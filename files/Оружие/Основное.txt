@@ -1,0 +1,36 @@
+CAR-4 "Верный друг" (P)
+NW B-9 "Призрак" (P)
+PC9 "Ветеран спецназа" (P)
+Месть королевы (P)
+SG Compact-7 "Оборотень" (P)
+Ziv Commando "Сюрприз" (P)
+R900S "Громовая коса" (P)
+VF-7S "Перышко" (P)
+A114 "Небесный страж" (P)
+R880 "Король двора" (P)
+CAR-4 "Монумент" (P)
+KU-59 "Возмездие" (P)
+Mosconi 12C "Браконьер" (P)
+Mosconi 12C "Самогонщик" (P)
+R900S "Копье" (P)
+Spearfish 1895
+Ziv Commando
+CAR-4
+Reinfeld 880
+SA A144
+FIK PC9
+Northwest B-9
+Mosconi 12 Classic
+Reinfeld 900S
+Blyspruta MX63
+SG Compact-7
+VF-7S
+FIK 22 TLR
+FSA-12G
+WAR-45
+ATK-7
+Adelig RG5
+Chanit S3
+M7 Pursuivant
+TAS-12
+KU-59
